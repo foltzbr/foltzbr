@@ -11,6 +11,7 @@
 <!-- PROJECTS:START -->
 | project | what | lang |
 |---|---|---|
+| [100FZADA](https://github.com/foltzbr/100FZADA) | Unofficial helper for the 100pracada football auction game, as a userscript and Chrome extension | JavaScript |
 | [tic-tac-toe](https://github.com/foltzbr/tic-tac-toe) | Retro HTML5 tic-tac-toe, play against the computer or with 2 players | HTML |
 | [snake-game](https://github.com/foltzbr/snake-game) | Retro HTML5 snake game, classic Snake to play in the browser | HTML |
 | [FoltzWBS](https://github.com/foltzbr/FoltzWBS) | Interactive Python tool to manage webhooks: add, list, verify, delete and send bulk messages | Python |
