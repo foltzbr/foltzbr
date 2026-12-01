@@ -50,9 +50,10 @@
 | [100FZADA](https://github.com/foltzbr/100FZADA) | Unofficial helper for the 100pracada football auction game, as a userscript and Chrome extension | JavaScript |
 | [tic-tac-toe](https://github.com/foltzbr/tic-tac-toe) | Retro HTML5 tic-tac-toe, play against the computer or with 2 players | HTML |
 | [snake-game](https://github.com/foltzbr/snake-game) | Retro HTML5 snake game, classic Snake to play in the browser | HTML |
-| [FoltzWBS](https://github.com/foltzbr/FoltzWBS) | Interactive Python tool to manage webhooks: add, list, verify, delete and send bulk messages | Python |
+| [adivinhe-o-jogador](https://github.com/foltzbr/adivinhe-o-jogador) | Daily football guessing game in the browser: one player a day, eight guesses (PT, EN, ES) | JavaScript |
 | [FGUESSER](https://github.com/foltzbr/FGUESSER) | Map cheat for GeoGuessr and OpenGuessr with real location reveal and fast map pin | JavaScript |
 | [FZRBX](https://github.com/foltzbr/FZRBX) | Open-source browser extension that displays a fake Robux balance for streaming, videos and UI demos | JavaScript |
+| [FoltzWBS](https://github.com/foltzbr/FoltzWBS) | Interactive Python tool to manage webhooks: add, list, verify, delete and send bulk messages | Python |
 <!-- PROJECTS:END -->
 
 ### `~/now-playing`
@@ -74,7 +75,7 @@
 <p align="center">
 <!-- PROFILE-BADGES:START -->
 <img src="https://komarev.com/ghpvc/?username=foltzbr&color=00ff00&style=flat" alt="views" />
-<img src="https://img.shields.io/badge/profile_age-2y_6m-00ff00" alt="profile age" />
+<img src="https://img.shields.io/badge/profile_age-2y_8m-00ff00" alt="profile age" />
 <img src="https://img.shields.io/badge/build-passing_somehow-00ff00" alt="build" />
 <!-- PROFILE-BADGES:END -->
 </p>
