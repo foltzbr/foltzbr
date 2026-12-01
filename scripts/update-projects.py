@@ -1,7 +1,7 @@
 """Regenerate the dynamic sections of the profile README.
 
 - fetches public repos, skips forks and the profile repo itself,
-  keeps the 4 most recently updated ones (name, url, description, language)
+  lists the pinned ones first, then the most recently updated (name, url, description, language)
 - fetches the account creation date and renders a compact profile age
 - stdlib only
 """
@@ -13,6 +13,7 @@ from datetime import date, datetime
 
 USER = "foltzbr"
 API = "https://api.github.com"
+PINNED = ["100FZADA"]
 
 
 def api(path):
@@ -57,7 +58,8 @@ def main():
     created = datetime.strptime(user["created_at"], "%Y-%m-%dT%H:%M:%SZ").date()
     age = age_fmt(created, date.today())
     repos = api("/users/%s/repos?per_page=100&type=public&sort=pushed&direction=desc" % USER)
-    picks = [r for r in repos if not r.get("fork") and r.get("name") != USER][:6]
+    own = [r for r in repos if not r.get("fork") and r.get("name") != USER]
+    picks = sorted(own, key=lambda r: r.get("name") not in PINNED)[:8]
     rows = ["| project | what | lang |", "|---|---|---|"]
     for r in picks:
         desc = (r.get("description") or "").strip() or "classified"

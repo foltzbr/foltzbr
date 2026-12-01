@@ -6,6 +6,42 @@
 </a>
 </p>
 
+### `~/featured`
+
+<div align="center">
+<a href="https://github.com/foltzbr/100FZADA"><img src="https://raw.githubusercontent.com/foltzbr/100FZADA/main/imagens/capa-animada.svg" width="720" alt="100FZADA" /></a>
+<br />
+<a href="https://greasyfork.org/scripts/608305-100fzada"><img src="https://img.shields.io/badge/install-GreasyFork-39d353?style=for-the-badge&labelColor=0d1117" alt="install 100FZADA from Greasy Fork" /></a>
+<a href="https://github.com/foltzbr/100FZADA"><img src="https://img.shields.io/badge/source-100FZADA-39d353?style=for-the-badge&labelColor=0d1117" alt="100FZADA source code" /></a>
+<br />
+<sub>helper for the 100pracada football auction game, on desktop and phone</sub>
+</div>
+
+### `~/entertainment`
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="180">
+<a href="https://foltzbr.github.io/adivinhe-o-jogador/"><img src="assets/guess-icon.svg" width="64" alt="guess the player" /></a>
+<br />
+<a href="https://foltzbr.github.io/adivinhe-o-jogador/"><img src="https://img.shields.io/badge/GUESS_THE_PLAYER-39d353?style=for-the-badge" alt="guess the player" /></a>
+</td>
+<td align="center" width="180">
+<a href="https://foltzbr.github.io/snake-game/"><img src="assets/snake-icon.svg" width="64" alt="play snake" /></a>
+<br />
+<a href="https://foltzbr.github.io/snake-game/"><img src="https://img.shields.io/badge/PLAY_SNAKE-39d353?style=for-the-badge" alt="play snake" /></a>
+</td>
+<td align="center" width="180">
+<a href="https://foltzbr.github.io/tic-tac-toe/"><img src="assets/tictactoe-icon.svg" width="64" alt="play tic-tac-toe" /></a>
+<br />
+<a href="https://foltzbr.github.io/tic-tac-toe/"><img src="https://img.shields.io/badge/PLAY_TIC_TAC-39d353?style=for-the-badge" alt="play tic-tac-toe" /></a>
+</td>
+</tr>
+</table>
+<sub>click to play in the browser, no install, works on your phone</sub>
+</div>
+
 ### `~/projects`
 
 <!-- PROJECTS:START -->
@@ -24,26 +60,6 @@
 [![now playing](assets/now-playing.svg)](https://open.spotify.com/track/0LJFQp5QziQP4QjUybN9yP)
 
 <sub>audio doesn't play inside the readme — click to open on spotify · also on [youtube](https://www.youtube.com/watch?v=Hu3kHfmcSr4)</sub>
-
-### `~/entertainment`
-
-<div align="center">
-<table>
-<tr>
-<td align="center">
-<a href="https://foltzbr.github.io/snake-game/" target="_blank"><img src="assets/snake-icon.svg" alt="snake" /></a>
-<br />
-<a href="https://foltzbr.github.io/snake-game/" target="_blank"><img src="https://img.shields.io/badge/PLAY_SNAKE-39d353?style=for-the-badge&labelColor=0d1117&color=39d353" alt="play snake" /></a>
-</td>
-<td align="center">
-<a href="https://foltzbr.github.io/tic-tac-toe/" target="_blank"><img src="assets/tictactoe-icon.svg" alt="tic-tac-toe" /></a>
-<br />
-<a href="https://foltzbr.github.io/tic-tac-toe/" target="_blank"><img src="https://img.shields.io/badge/PLAY_TIC_TAC-39d353?style=for-the-badge&labelColor=0d1117&color=39d353" alt="play tic-tac-toe" /></a>
-</td>
-</tr>
-</table>
-<sub>click to play — no install</sub>
-</div>
 
 ### `~/activity`
 
